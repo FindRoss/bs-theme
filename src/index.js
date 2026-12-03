@@ -21,6 +21,7 @@ import tableToggle from "./modules/TableToggle";
 import Faqs from "./modules/Faqs";
 import USMap from "./modules/USMap";
 import CryptoRegulationsTracker from "./modules/CryptoRegulationsTracker";
+import "./modules/WebVitals";
 
 // const cardFocus = new CardFocus()
 const sidebarMenu = new SidebarMenu()
